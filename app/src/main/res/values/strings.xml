@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contacts</string>
+    <string name="app_subtitle">People &amp; quick actions</string>
+    <string name="search_contacts_hint">Search name, phone, email, or company…</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_favorites">Favorites</string>
+    <string name="filter_family">Family</string>
+    <string name="filter_work">Work</string>
+    <string name="filter_friends">Friends</string>
+    <string name="group_other">Other</string>
+
+    <string name="add_contact">Add Contact</string>
+    <string name="edit_contact">Edit Contact</string>
+    <string name="contact_details">Contact Details</string>
+
+    <string name="label_name">Full Name *</string>
+    <string name="label_phone">Phone Number *</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_company">Company / Role</string>
+    <string name="label_notes">Notes</string>
+    <string name="label_group">Group</string>
+    <string name="label_favorite">Mark as favorite</string>
+
+    <string name="action_call">Call</string>
+    <string name="action_message">Message</string>
+    <string name="action_email">Email</string>
+    <string name="action_share">Share</string>
+    <string name="action_save">Save Contact</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_favorite">Toggle favorite</string>
+
+    <string name="error_invalid_name">Please enter a valid contact name</string>
+    <string name="error_invalid_phone">Please enter a valid phone number (at least 7 digits)</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+
+    <string name="contact_saved">Contact saved</string>
+    <string name="contact_deleted">Contact deleted</string>
+    <string name="undo">Undo</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete_confirm_title">Delete contact?</string>
+    <string name="delete_confirm_message">Are you sure you want to remove this contact?</string>
+
+    <string name="no_dialer_app">No phone dialer app found on this device</string>
+    <string name="no_sms_app">No messaging app found on this device</string>
+    <string name="no_email_app">No email app found on this device</string>
+    <string name="share_contact_via">Share contact via</string>
+
+    <string name="empty_contacts_title">No contacts yet</string>
+    <string name="empty_contacts_subtitle">Tap + to add your first contact for quick calling and messaging.</string>
+    <string name="empty_search_title">No matching contacts</string>
+    <string name="empty_search_subtitle">Try searching by a different name, number, or group.</string>
+</resources>
