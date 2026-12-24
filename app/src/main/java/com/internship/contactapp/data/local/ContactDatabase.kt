@@ -33,6 +33,11 @@ abstract class ContactDatabase : RoomDatabase() {
             }
         }
 
+        internal fun resetInstanceForTesting() {
+            INSTANCE?.close()
+            INSTANCE = null
+        }
+
         private class SeedCallback : Callback() {
             override fun onCreate(db: SupportSQLiteDatabase) {
                 super.onCreate(db)
